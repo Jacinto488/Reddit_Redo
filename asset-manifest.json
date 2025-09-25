@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Reddit_Redo/static/css/main.fc22e5a5.css",
+    "main.js": "/Reddit_Redo/static/js/main.fa63b906.js",
+    "index.html": "/Reddit_Redo/index.html",
+    "main.fc22e5a5.css.map": "/Reddit_Redo/static/css/main.fc22e5a5.css.map",
+    "main.fa63b906.js.map": "/Reddit_Redo/static/js/main.fa63b906.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fc22e5a5.css",
+    "static/js/main.fa63b906.js"
+  ]
+}
