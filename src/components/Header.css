@@ -1,0 +1,54 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centers the title */
+  padding: 15px 30px;
+  background-color: #15b6df;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-radius: 12px; /* rounded corners */
+  transition: all 0.3s ease; /* smooth transition for hover effects */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease; /* smooth color transition */
+}
+
+.header a:hover {
+  color: #050101a2; /* new color on hover */
+  text-decoration: underline;
+}
+
+.header:hover {
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3); /* stronger shadow */
+  transform: translateY(-3px); /* shift slightly up */
+}
+
+
+
+
+.home-button {
+  background-color: white;
+  color: #ff4500;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.home-button:hover {
+  transform: scale(1.05);
+  background-color: #ffe0d6;
+  color: #cc3700;
+  box-shadow:#cc3700 0px 4px 8px rgba(0, 0, 0, 0.2);
+}

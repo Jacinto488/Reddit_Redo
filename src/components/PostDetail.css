@@ -1,0 +1,63 @@
+.post-detail {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.post-detail h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.post-detail img {
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.no-image {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+}
+
+.post-detail p {
+  margin: 8px 0;
+}
+
+.post-detail h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.comments {
+  list-style: none;
+  padding: 0;
+}
+
+.comment {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: #f7f7f7;
+  border-radius: 8px;
+}
+
+.home-button {
+  margin-bottom: 20px;
+}
+
+.home-button a {
+  text-decoration: none;
+  color: #3498db;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.home-button a:hover {
+  color: #1d6fa5;
+}
