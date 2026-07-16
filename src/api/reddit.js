@@ -3,7 +3,7 @@ const API_ROOT = 'https://www.reddit.com';
 
 const fetchJson = async (url) => {
   try {
-    const response = await fetch(`${CORS_PROXY}${encodeURIComponent(url)}`);
+    const response = await fetch(url);
     if (!response.ok) throw new Error('Network response not ok');
     return await response.json();
   } catch (error) {
