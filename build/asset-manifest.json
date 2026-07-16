@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Reddit_Redo/static/css/main.fc22e5a5.css",
-    "main.js": "/Reddit_Redo/static/js/main.fa63b906.js",
+    "main.js": "/Reddit_Redo/static/js/main.baca5246.js",
     "index.html": "/Reddit_Redo/index.html",
     "main.fc22e5a5.css.map": "/Reddit_Redo/static/css/main.fc22e5a5.css.map",
-    "main.fa63b906.js.map": "/Reddit_Redo/static/js/main.fa63b906.js.map"
+    "main.baca5246.js.map": "/Reddit_Redo/static/js/main.baca5246.js.map"
   },
   "entrypoints": [
     "static/css/main.fc22e5a5.css",
-    "static/js/main.fa63b906.js"
+    "static/js/main.baca5246.js"
   ]
 }
